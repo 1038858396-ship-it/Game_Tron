@@ -45,3 +45,6 @@ Java | NetBeans IDE
 3. 在IDE内编译运行
 
 > 打包好的可执行文件放在 [Releases](../../releases)
+
+## 感谢共同完成本项目的成员 
+Gz1319
